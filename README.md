@@ -2,32 +2,47 @@
 
 A warm, restrained Catppuccin Mocha variant for Omarchy.
 
-This repository is a standalone export of the Omarchy Catppuccin theme with the
-local color override used on Lennert's workstation. The backgrounds, icons,
-Neovim integration, previews, and editor integration remain the stock Omarchy
-Catppuccin assets.
+![Warm Catppuccin Mocha desktop preview](preview.png)
 
-## Palette changes
-
-- Accent: `#eba0ac`
-- Dark background: `#181825`
-- Darker background: `#11111b`
-- Orange: `#fab387`
-
-All other values in `colors.toml` are unchanged from the Omarchy Catppuccin
-theme used as the base.
+This repository packages a standalone Omarchy theme based on the stock Omarchy
+Catppuccin Mocha assets, tuned with a warmer accent and deeper dark surfaces in
+`colors.toml`. The included wallpapers (`backgrounds/`), icon theme
+(`icons.theme`), Neovim config (`neovim.lua`), and VS Code theme mapping
+(`vscode.json`) stay aligned with the upstream Omarchy Catppuccin setup.
 
 ## Install
 
 ```bash
-omarchy theme install https://github.com/lennertvhoy/omarchy-warm-catppuccin-theme.git
+omarchy theme install https://github.com/lennertvhoy/omarchy-warm-catppuccin-theme
 ```
 
-Omarchy derives the installed theme name from the repository name as
-`warm-catppuccin`. Installing a theme applies it immediately; this repository
-does not change an existing installation by itself.
+Omarchy derives the installed theme name (`warm-catppuccin`) from the
+repository name and applies the theme immediately without altering existing
+theme files outside the theme directory.
 
-## Attribution
+## Palette shift vs standard Catppuccin Mocha
 
-The included theme assets are based on the Omarchy Catppuccin theme. See
-`LICENSE` for the upstream Omarchy license.
+Compared to the stock Omarchy Catppuccin Mocha configuration, `colors.toml`
+shifts the accent and background hierarchy toward warmer, deeper tones:
+
+| Token | Value | Role |
+|---|---|---|
+| `accent` | `#eba0ac` | Warm Catppuccin Maroon accent |
+| `dark_background` | `#181825` | Deeper Mantle surface |
+| `darker_background` | `#11111b` | Deepest Crust backdrop |
+| `orange` | `#fab387` | Warm Peach highlight |
+
+All remaining palette tokens in `colors.toml` (such as `background = "#1e1e2e"`
+and `foreground = "#cdd6f4"`) remain unchanged from the upstream Omarchy
+Catppuccin Mocha base.
+
+## Attribution & License
+
+Based on the [Catppuccin](https://catppuccin.com/) Mocha palette and the
+upstream Omarchy Catppuccin theme. See [LICENSE](LICENSE) for the upstream MIT
+license.
+
+## Links
+
+- [lennertvhoy.github.io](https://lennertvhoy.github.io/)
+- [Arch & Omarchy Daily Driver Guide](https://lennertvhoy.github.io/Lenny_Guides/linux/arch-omarchy-daily-driver/)
