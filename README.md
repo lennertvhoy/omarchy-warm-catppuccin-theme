@@ -42,7 +42,7 @@ Based on the [Catppuccin](https://catppuccin.com/) Mocha palette and the
 upstream Omarchy Catppuccin theme. See [LICENSE](LICENSE) for the upstream MIT
 license.
 
-## Links
+## Workshop & Field Notes
 
-- [lennertvhoy.github.io](https://lennertvhoy.github.io/)
-- [Arch & Omarchy Daily Driver Guide](https://lennertvhoy.github.io/Lenny_Guides/linux/arch-omarchy-daily-driver/)
+- **[Open Engineering Workshop](https://lennertvhoy.github.io/)** — open knowledge base, interactive labs, and companion Linux tools
+- **[Arch & Omarchy Daily Driver Guide](https://lennertvhoy.github.io/Lenny_Guides/linux/arch-omarchy-daily-driver/)** — full desktop workflow, theme layout, and Wayland setup notes in *Lenny Guides*
