@@ -2,7 +2,7 @@
 
 > **Archival note:** This theme repository is archived and no longer actively updated. The `omarchy theme install` URL below remains intact so existing users can continue installing it as-is.
 
-A warm, restrained Catppuccin Mocha variant for Omarchy.
+An archived warm, restrained Catppuccin Mocha color tweak for the [Omarchy](https://omarchy.org/) Arch/Hyprland Linux desktop.
 
 This repository packages a standalone Omarchy theme based on the stock Omarchy Catppuccin Mocha assets, tuned with four warmer accent and darker background tokens in `colors.toml`. The included wallpapers (`backgrounds/`), icon theme (`icons.theme`), Neovim config (`neovim.lua`), and VS Code theme mapping (`vscode.json`) stay aligned with the upstream Omarchy Catppuccin setup.
 
